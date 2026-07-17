@@ -1,0 +1,19 @@
+[project]
+name = "rerun-importer-b3d"
+version = "0.1.0"
+description = "Rerun external importer for AddBiomechanics .b3d files"
+requires-python = ">=3.10"
+dependencies = [
+  "rerun-sdk>=0.34.0",
+  "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+b3d = ["nimblephysics>=0.10.0"]
+
+[project.scripts]
+rerun-importer-b3d = "rerun_importer_b3d:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
